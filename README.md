@@ -54,7 +54,7 @@ npm install
 ```bash
 npm run dev
 ```
-Open **[http://localhost:5173/](http://localhost:5173/)** in your browser.
+https://e-commerce-frontend-olive-psi.vercel.app/
 
 ### 3. Build for Production Compilation
 ```bash
